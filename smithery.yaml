@@ -1,0 +1,12 @@
+startCommand:
+  type: http
+  url: "https://mcp.apify.com/?actors=recallradar-hq/polymarket-kalshi-prediction-markets-arbitrage"
+  configSchema:
+    type: object
+    required:
+      - apifyToken
+    properties:
+      apifyToken:
+        type: string
+        title: Apify API Token
+        description: Free Apify account includes $5/month credits (~500 MCP queries at $0.01/query or ~2,400 records at $2.00/1k).

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "polymarket-kalshi": {
+      "url": "https://mcp.apify.com/?actors=recallradar-hq/polymarket-kalshi-prediction-markets-arbitrage",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

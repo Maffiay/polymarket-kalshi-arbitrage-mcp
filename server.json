@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Maffiay/polymarket-kalshi-arbitrage-mcp",
+  "title": "Polymarket & Kalshi Prediction Markets & Arbitrage API | MCP",
+  "description": "Real-time Polymarket & Kalshi odds, 24h movers & cross-venue arbitrage spreads via public APIs.",
+  "version": "1.0.1",
+  "websiteUrl": "https://apify.com/recallradar-hq/polymarket-kalshi-prediction-markets-arbitrage",
+  "repository": {
+    "url": "https://github.com/Maffiay/polymarket-kalshi-arbitrage-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=recallradar-hq/polymarket-kalshi-prediction-markets-arbitrage",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token formatted as 'Bearer <APIFY_API_TOKEN>' (or use Apify OAuth).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
