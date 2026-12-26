@@ -1,7 +1,7 @@
 # Polymarket & Kalshi Prediction Markets & Arbitrage API | MCP Server & Free Calculator
 
 [![Apify Store](https://img.shields.io/badge/Apify_Store-Live_Actor_%235-00C853?style=flat-square)](https://apify.com/recallradar-hq/polymarket-kalshi-prediction-markets-arbitrage)
-[![Glama MCP Directory](https://img.shields.io/badge/Glama_MCP-Connector-6366F1?style=flat-square)](https://glama.ai/mcp/connectors/io.github.Maffiay/polymarket-kalshi-arbitrage-mcp)
+[![Glama MCP Directory](https://img.shields.io/badge/Glama_MCP-Connector-6366F1?style=flat-square)](https://glama.ai/mcp/connectors/com.apify.mcp/polymarket-and-kalshi-prediction-markets-and-arbitrage-mcp)
 [![MCP Protocol](https://img.shields.io/badge/MCP_Streamable_HTTP-2025--03--26-0EA5E9?style=flat-square)](https://mcp.apify.com/?actors=recallradar-hq/polymarket-kalshi-prediction-markets-arbitrage)
 [![Free Calculator](https://img.shields.io/badge/Browser_Calculator-Free_%240-10B981?style=flat-square)](https://maffiay.github.io/polymarket-kalshi-arbitrage-mcp/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-94A3B8?style=flat-square)](./LICENSE)
@@ -18,7 +18,7 @@
 - **Apify Store Actor (`$2.00 / 1,000 records` · `$0.01 / MCP query`)**: https://apify.com/recallradar-hq/polymarket-kalshi-prediction-markets-arbitrage
 - **Apify Hosted Streamable HTTP MCP Gateway**: `https://mcp.apify.com/?actors=recallradar-hq/polymarket-kalshi-prediction-markets-arbitrage`
 - **Apify Standby REST & MCP Endpoint**: `https://recallradar-hq--polymarket-kalshi-prediction-markets-arbitrage.apify.actor`
-- **Glama MCP Directory**: https://glama.ai/mcp/connectors/io.github.Maffiay/polymarket-kalshi-arbitrage-mcp
+- **Glama MCP Directory**: https://glama.ai/mcp/connectors/com.apify.mcp/polymarket-and-kalshi-prediction-markets-and-arbitrage-mcp
 - **Official MCP Registry Namespace**: `io.github.Maffiay/polymarket-kalshi-arbitrage-mcp` (see [`server.json`](./server.json))
 
 > **Zero-Source-Leak Public Showcase**: This repository publishes the free interactive browser calculator (`docs/`), official MCP registry manifest (`server.json`), client configs (`mcp-client-configs/`), and free n8n Cloud workflow templates (`n8n-templates/`). The hosted production Actor runtime executes on Apify Cloud (`recallradar-hq/polymarket-kalshi-prediction-markets-arbitrage`, Actor ID `i0INwrMEAdBHKqwu9`, Build `1.0.1` / `k9mKBskJlqBc3uRaW`).
