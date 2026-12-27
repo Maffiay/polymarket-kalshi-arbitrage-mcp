@@ -4,6 +4,7 @@
 [![Glama MCP Directory](https://img.shields.io/badge/Glama_MCP-Connector-6366F1?style=flat-square)](https://glama.ai/mcp/connectors/com.apify.mcp/polymarket-and-kalshi-prediction-markets-and-arbitrage-mcp)
 [![MCP Protocol](https://img.shields.io/badge/MCP_Streamable_HTTP-2025--03--26-0EA5E9?style=flat-square)](https://mcp.apify.com/?actors=recallradar-hq/polymarket-kalshi-prediction-markets-arbitrage)
 [![Free Calculator](https://img.shields.io/badge/Browser_Calculator-Free_%240-10B981?style=flat-square)](https://maffiay.github.io/polymarket-kalshi-arbitrage-mcp/)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/maffiay/polymarket-kalshi-arbitrage-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-94A3B8?style=flat-square)](./LICENSE)
 
 **Real-time unified prediction market odds, 24h probability shocks, and deterministic cross-venue Polymarket vs. Kalshi spread divergences — powered 100% by official zero-auth public APIs with Apify Standby REST, Streamable HTTP MCP, and a free browser fee calculator.**
